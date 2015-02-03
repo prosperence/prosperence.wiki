@@ -22,3 +22,6 @@ Once the core program is established, the possibilities are endless. The followi
   - A collection of dynamic and interactive mini-lectures to help bring clarity and understanding to the more complex elements of the financial world.
 * Integrate voice controls with wit.ai
   - Allow users to complete the questionnaires (and search University of Prosperence vids/resources) by voice.
+* Create a forum where users can propose new features and up-vote/down-vote other proposed features.
+  - Only let users vote once per issue.
+  - Implement some system of rudimentary quality control (block spam posts).
