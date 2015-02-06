@@ -20,6 +20,7 @@ Once the core program is established, the possibilities are endless. The followi
   - Review insurances, retirement details and allocation, etc. All tied in with their current individual plan.
 * University of Prosperence
   - A collection of dynamic and interactive mini-lectures to help bring clarity and understanding to the more complex elements of the financial world.
+  - This could also be a great place to work with react.
 * Integrate voice controls with wit.ai
   - Allow users to complete the questionnaires (and search University of Prosperence vids/resources) by voice.
 * Create a forum where users can propose new features and up-vote/down-vote other proposed features.
