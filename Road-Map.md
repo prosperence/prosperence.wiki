@@ -26,3 +26,5 @@ Once the core program is established, the possibilities are endless. The followi
 * Create a forum where users can propose new features and up-vote/down-vote other proposed features.
   - Only let users vote once per issue.
   - Implement some system of rudimentary quality control (block spam posts).
+* Community aspect to connect advisors with investors.
+  - Allow users to post questions in a forum and advisors (and other users) to answer/discuss the questions. Then users can up-vote/down-vote answers and allow users to rate advisors they work with (or have worked with).
