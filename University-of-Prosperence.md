@@ -41,21 +41,7 @@ Current Radar
   - What is an IRA?
   - What does 'Roth' mean?
 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+#### Khan Academy
+Khan Academy's [Core Finance section](https://www.khanacademy.org/economics-finance-domain/core-finance) offers a large library of video tutorials on personal finance. [Khan Academy's api](http://api-explorer.khanacademy.org/api/v1/topic/topic_slug/videos) offers access to all of these video tutorial in JSON format.
+
+An initial iteration of Prosperance University could feature information indexed from Khan Academy's API into a CloudSearch domain.
